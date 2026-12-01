@@ -1,0 +1,12 @@
+{
+  "name": "neon-rift-last-stand",
+  "version": "4.4.0",
+  "private": true,
+  "description": "NEON RIFT - Last Stand, FPS de supervivencia con munici\u00f3n, suministros, hordas y jefes para GitHub Pages",
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "dependencies": {
+    "babylonjs": "7.54.3"
+  }
+}
